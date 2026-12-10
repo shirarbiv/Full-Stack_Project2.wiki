@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 חוזה ממשק משותף — פרויקט MindArcade
 1. שמות קבצים ונתיבים מוסכמים
 pages/auth.html — עמוד כניסה והרשמה (שותפה 1)
@@ -63,3 +65,5 @@ clearSessionCookie() -> מוחקת את ה־cookie.
 getCurrentUser() -> מחזירה את אובייקט המשתמש המלא לפי getSessionCookie() (או null אם אין משתמש מחובר).
 
 recordGameActivity(activityData) -> מקבלת { gameId, gameName, difficulty, score, durationSec }, מוצאת את המשתמש המחובר הנוכחי, מוסיפה רשומה ל־activities עם timestamp נוכחי, מעדכנת totalScore (+= score), ושומרת ב־localStorage.
+
+</div>
